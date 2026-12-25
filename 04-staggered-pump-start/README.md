@@ -1,5 +1,7 @@
 # 04: Staggered pump start
 
+**English** | [日本語](README.ja.md)
+
 **Shows:** an on-delay timer (TON) used to stagger two motor starts.
 
 ## Brief

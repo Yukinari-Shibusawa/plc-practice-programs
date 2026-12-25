@@ -1,5 +1,7 @@
 # 05: Slosh filter
 
+**English** | [日本語](README.ja.md)
+
 **Shows:** an on-delay timer (TON) used as a filter (debounce), so a flickering input doesn't chatter an output.
 
 ## Brief

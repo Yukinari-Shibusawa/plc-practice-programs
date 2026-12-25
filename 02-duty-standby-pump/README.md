@@ -1,5 +1,7 @@
 # 02: Duty/standby pump
 
+**English** | [日本語](README.ja.md)
+
 **Shows:** automatic changeover from a duty pump to a standby pump when the duty pump's overload trips.
 
 ## Brief
