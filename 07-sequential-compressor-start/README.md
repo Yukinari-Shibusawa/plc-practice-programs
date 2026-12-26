@@ -1,5 +1,7 @@
 # 07: Sequential compressor start
 
+**English** | [日本語](README.ja.md)
+
 **Shows:** two chained on-delay timers (TON) that start three compressors one after another, with Stop and any overload dropping the whole sequence.
 
 ## Brief

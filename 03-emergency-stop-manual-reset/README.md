@@ -1,5 +1,7 @@
 # 03: Emergency stop with manual reset
 
+**English** | [日本語](README.ja.md)
+
 **Shows:** an emergency stop that drops the run latch, so releasing the E-stop doesn't restart the plant.
 
 ## Brief

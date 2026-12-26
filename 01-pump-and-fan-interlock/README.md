@@ -1,5 +1,7 @@
 # 01: Pump and fan interlock
 
+**English** | [日本語](README.ja.md)
+
 **Shows:** two seal-in (latching) circuits, and a permissive that makes one depend on the other.
 
 ## Brief

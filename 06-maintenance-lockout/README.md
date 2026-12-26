@@ -1,5 +1,7 @@
 # 06: Maintenance lockout
 
+**English** | [日本語](README.ja.md)
+
 **Shows:** an up counter (CTU) that counts pump starts, raises an alarm after a set number, and blocks further starts until the alarm is reset.
 
 ## Brief
